@@ -4,7 +4,7 @@ Monitor ABB robots, follow live motion in a 3D Digital Twin, and edit RAPID prog
 
 ## [Download RoboTwin for Windows x64](https://github.com/kadhiravan01/robotwin/releases/download/windows/RoboTwin-Windows-x64.zip)
 
-**137 MiB** · Includes the installer, 13 robot models and two positioners. No development tools required.
+**137 MiB** Â· Includes the installer and model library. No development tools required.
 
 ## Install
 
@@ -16,9 +16,15 @@ Monitor ABB robots, follow live motion in a 3D Digital Twin, and edit RAPID prog
 
 The installer is unsigned. Follow your organization's software policy.
 
+## Model library
+
+RoboTwin includes 13 robot models and two positioners. You can also import your own compatible model packages.
+
+Close RoboTwin, copy each complete robot package into its own folder under `%APPDATA%\RoboTwin RC\models`, then restart the app. Place versioned mechanism packages under `models\mechanisms-v1`.
+
 ## Connect a controller
 
-Open **Settings → Connection**. Choose **IRC5** for RobotWare 6 or **OmniCore** for RobotWare 7. Enter the controller address, port and authorized account details. Verify the controller identity and HTTPS certificate where applicable, then select **Test connection** and **Connect**.
+Open **Settings â†’ Connection**. Choose **IRC5** for RobotWare 6 or **OmniCore** for RobotWare 7. Enter the controller address, port and authorized account details. Verify the controller identity and HTTPS certificate where applicable, then select **Test connection** and **Connect**.
 
 | Workspace | What you can do |
 | --- | --- |
@@ -35,6 +41,6 @@ Tested with RobotStudio virtual controllers. Physical installations require inde
 
 Run `Get-FileHash .\RoboTwin-Windows-x64.zip -Algorithm SHA256` in PowerShell and compare the result with
 
-`3229a122bb69cc5b0431aeee56ca8fbbef8605e3212d066f4b1923e951bc5d03`
+`13c7728f63c3026023cd52313de42720b95833d7877c310ac1090ded927ad869`
 
 </details>
